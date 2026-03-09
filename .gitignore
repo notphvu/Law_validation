@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.env.local
+.env.*.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables with secrets
+.env
+!.env.example
+
+# Vector Database (large files)
+chroma_db/
+*.sqlite
+*.sqlite3
+*.json
+*.docx
+*.csv
+
+# Large Output Files
+*.log
+log/
+logs/
+output/
+reports/
+
+# Cache and Temporary
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Test and Evaluation Results
+generation_*.txt
+test_*.log
+*_report.json
+*_report.txt
+evaluation_results/
+
+# macOS
+*.dmg
+.Spotlight-V100
+.Trashes
+
+# Project specific
+data/
+raw_data/
+models/
+*.pkl
+*.joblib
